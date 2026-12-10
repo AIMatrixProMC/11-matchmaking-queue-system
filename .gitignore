@@ -1,0 +1,7 @@
+matchmaking
+matchmaking.exe
+*.exe
+bin/
+.idea/
+.vscode/
+*.log
